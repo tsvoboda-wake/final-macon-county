@@ -28,7 +28,7 @@
   </head>
   <body>
     <!-- Responsive navbar-->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-nav-dark">
       <div class="container px-5">
         <a class="navbar-brand" href="../index.html"
           ><img src="../images/mock-macon-county-north-carolina.png"
@@ -64,32 +64,34 @@
               >
             </li>
             <li class="nav-item dropdown">
-              <!-- TODO: nav to departments page from within dropdown or as link in main navbar? -->
-              <a
-                class="nav-link dropdown-toggle active"
-                aria-current="page"
-                href="./departments.html"
-                id="navbarDarkDropdownMenuLink"
-                role="button"
-                data-bs-toggle="dropdown"
-                aria-expanded="false"
-                >Departments
-              </a>
-              <ul
-                class="dropdown-menu dropdown-menu-dark"
-                aria-labelledby="navbarDarkDropdownMenuLink"
-              >
-                <li>
-                  <a class="dropdown-item" href="./parksRec.html"
-                    >Parks &amp; Rec
-                  </a>
-                </li>
-                <li>
-                  <a class="dropdown-item" href="./publicSafety.html"
-                    >Public Safety
-                  </a>
-                </li>
-              </ul>
+              <div class="btn-group">
+                <a href="#" role="button" class="nav-link active"
+                  >Departments</a
+                >
+                <a
+                  class="nav-link dropdown-toggle"
+                  id="navbarDarkDropdownMenuLink"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                </a>
+                <ul
+                  class="dropdown-menu dropdown-menu-dark"
+                  aria-labelledby="navbarDarkDropdownMenuLink"
+                >
+                  <li>
+                    <a class="dropdown-item" href="./parksRec.html"
+                      >Parks &amp; Rec
+                    </a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="./publicSafety.html"
+                      >Public Safety
+                    </a>
+                  </li>
+                </ul>
+              </div>
             </li>
           </ul>
         </div>
