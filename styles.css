@@ -5993,10 +5993,6 @@ textarea.form-control-lg {
   color: #000;
 }
 
-.sr-only {
-  display: none;
-}
-
 .spinner-grow,
 .spinner-border {
   display: inline-block;
