@@ -51,6 +51,7 @@
   --bs-light-rgb: 248, 249, 250;
   --bs-dark-rgb: 33, 37, 41;
   --bs-nav-dark-rgb: 37,97,86;
+  --bs-accent-light-rgb: 230,201,173;
   --bs-white-rgb: 255, 255, 255;
   --bs-black-rgb: 0, 0, 0;
   --bs-body-color-rgb: 33, 37, 41;
@@ -8175,6 +8176,11 @@ textarea.form-control-lg {
 .bg-nav-dark {
   --bs-bg-opacity: 1;
   background-color: rgba(var(--bs-nav-dark-rgb), var(--bs-bg-opacity)) !important;
+}
+
+.bg-accent-light {
+  --bs-bg-opacity: 0.5;
+  background-color: rgba(var(--bs-accent-light-rgb), var(--bs-bg-opacity)) !important;
 }
 
 .bg-black {

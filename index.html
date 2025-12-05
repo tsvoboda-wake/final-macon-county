@@ -251,6 +251,48 @@
           </div>
         </div>
       </div>
+      <!-- Contact Us Form -->
+      <div class="card mb-5 p-3 bg-accent-light">
+        <h2 class="card-title">Contact Us</h2>
+        <form>
+          <!-- Name Input -->
+          <div class="mb-3">
+            <label for="nameInput" class="form-label">Name</label>
+            <input type="text" class="form-control" id="nameInput" />
+          </div>
+          <!-- Email Input -->
+          <div class="mb-3">
+            <label for="emailInput" class="form-label">Email address</label>
+            <input
+              type="email"
+              class="form-control"
+              id="emailInput"
+              aria-describedby="emailHelp"
+            />
+            <div id="emailHelp" class="form-text">
+              We'll never share your email with anyone else.
+            </div>
+          </div>
+          <!-- Subject Input -->
+          <div class="mb-3">
+            <label for="subjectInput" class="form-label">Subject</label>
+            <input type="text" class="form-control" id="subjectInput" />
+          </div>
+          <!-- Message Input -->
+          <div class="mb-3">
+            <label for="messageInput" class="form-label">Message</label>
+            <textarea
+              class="form-control"
+              id="messageInput"
+              aria-describedby="messageHelp"
+            ></textarea>
+            <div id="messageHelp" class="form-text">
+              Never send sensitive information.
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary">Send</button>
+        </form>
+      </div>
     </div>
     <!-- Footer-->
     <footer class="py-5 bg-dark">
