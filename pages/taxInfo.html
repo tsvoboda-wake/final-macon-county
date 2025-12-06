@@ -118,7 +118,7 @@
             standard Bootstrap core components. Feel free to use this template
             for any project you want!
           </p>
-          <a class="btn btn-primary" href="#!">Call to Action!</a>
+          <a class="btn btn-primary" href="#!">Pay Online</a>
         </div>
       </div>
       <!-- Call to Action-->
@@ -132,45 +132,114 @@
       </div>
       <!-- Content Row-->
       <div class="row gx-4 gx-lg-5">
-        <div class="col-md-4 mb-5">
-          <div class="card h-100">
-            <div class="card-body">
-              <h2 class="card-title">Card One</h2>
-              <p class="card-text">
-                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem
-                magni quas ex numquam, maxime minus quam molestias corporis
-                quod, ea minima accusamus.
-              </p>
-            </div>
-            <div class="card-footer">
-              <a class="btn btn-primary btn-sm" href="#!">More Info</a>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-4 mb-5">
-          <div class="card h-100">
-            <div class="card-body">
-              <h2 class="card-title">Card Two</h2>
-              <p class="card-text">
-                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quod
-                tenetur ex natus at dolorem enim! Nesciunt pariatur voluptatem
-                sunt quam eaque, vel, non in id dolore voluptates quos eligendi
-                labore.
-              </p>
-            </div>
-            <div class="card-footer">
-              <a class="btn btn-primary btn-sm" href="#!">More Info</a>
+        <!-- Downloadable Tax Forms Accordion -->
+        <div class="accordion mb-5" id="taxFormsAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseForms"
+                aria-expanded="false"
+                aria-controls="collapseForms"
+              >
+                Downloadable Tax Forms
+              </button>
+            </h2>
+            <div
+              id="collapseForms"
+              class="accordion-collapse collapse"
+              data-bs-parent="#taxFormsAccordion"
+            >
+              <div class="accordion-body">
+                List of forms here
+              </div>
             </div>
           </div>
         </div>
+        <!-- Tax FAQs Accordion -->
+        <h2>Tax FAQs</h2>
+        <div class="accordion mb-5" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseOne"
+                aria-expanded="false"
+                aria-controls="collapseOne"
+              >
+                When can I expect my refund?
+              </button>
+            </h2>
+            <div
+              id="collapseOne"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                <p>This is your answer</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseTwo"
+                aria-expanded="false"
+                aria-controls="collapseTwo"
+              >
+                How do major life events affect my taxes?
+              </button>
+            </h2>
+            <div
+              id="collapseTwo"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                <p>This is your answer</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseThree"
+                aria-expanded="false"
+                aria-controls="collapseThree"
+              >
+                How does the county use my tax dollars?
+              </button>
+            </h2>
+            <div
+              id="collapseThree"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                <p>This is your answer</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Cards -->
         <div class="col-md-4 mb-5">
           <div class="card h-100">
             <div class="card-body">
               <h2 class="card-title">Card Three</h2>
               <p class="card-text">
-                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem
-                magni quas ex numquam, maxime minus quam molestias corporis
-                quod, ea minima accusamus.
+                TODO: Popular Task Links Lorem ipsum dolor sit amet, consectetur
+                adipisicing elit. Rem magni quas ex numquam, maxime minus quam
+                molestias corporis quod, ea minima accusamus.
               </p>
             </div>
             <div class="card-footer">
