@@ -128,12 +128,41 @@
           </p>
         </div>
       </div>
-      <!-- Content Row-->
+      <!-- Content Row: Downloadable Permit Forms Accordion -->
       <div class="row gx-4 gx-lg-5">
-        <div class="col-md-4 mb-5">
+        <div class="accordion mb-5" id="permitFormsAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseForms"
+                aria-expanded="false"
+                aria-controls="collapseForms"
+              >
+                Downloadable Permit Application Forms
+              </button>
+            </h2>
+            <div
+              id="collapseForms"
+              class="accordion-collapse collapse"
+              data-bs-parent="#permitFormsAccordion"
+            >
+              <div class="accordion-body">
+                List of forms here
+                <a class="btn btn-primary" href="#!">Download</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Content Row: Application Guidelines -->
+      <div class="row gx-4 gx-lg-5">
+        <div class="mb-5">
           <div class="card h-100">
             <div class="card-body">
-              <h2 class="card-title">Card One</h2>
+              <h2 class="card-title">Application Guidelines</h2>
               <p class="card-text">
                 Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem
                 magni quas ex numquam, maxime minus quam molestias corporis
@@ -145,26 +174,19 @@
             </div>
           </div>
         </div>
-        <div class="col-md-4 mb-5">
-          <div class="card h-100">
-            <div class="card-body">
-              <h2 class="card-title">Card Two</h2>
-              <p class="card-text">
-                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quod
-                tenetur ex natus at dolorem enim! Nesciunt pariatur voluptatem
-                sunt quam eaque, vel, non in id dolore voluptates quos eligendi
-                labore.
-              </p>
-            </div>
-            <div class="card-footer">
-              <a class="btn btn-primary btn-sm" href="#!">More Info</a>
-            </div>
-          </div>
+      </div>
+      <!-- Call to Action-->
+      <div class="card text-white bg-secondary my-5 py-4 text-center">
+        <div class="card-body">
+          <h1 class="text-white m-0">Apply Now (TODO: hero image?)</h1>
         </div>
-        <div class="col-md-4 mb-5">
+      </div>
+      <!-- Content Row: Online Applications -->
+      <div class="row gx-4 gx-lg-5">
+        <div class="mb-5">
           <div class="card h-100">
             <div class="card-body">
-              <h2 class="card-title">Card Three</h2>
+              <h2 class="card-title">Online Applications</h2>
               <p class="card-text">
                 Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem
                 magni quas ex numquam, maxime minus quam molestias corporis
