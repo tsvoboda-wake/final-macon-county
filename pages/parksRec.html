@@ -191,7 +191,12 @@
             tenetur ex natus at dolorem enim! Nesciunt pariatur voluptatem sunt
             quam eaque, vel, non in id dolore voluptates quos eligendi labore.
           </p>
-          <a class="btn btn-primary" href="#!">Call to Action!</a>
+          <p><strong>Address: </strong>123 Parks Rec Lane</p>
+          <p>
+            <strong>Call Us: </strong
+            ><a href="tel:+15555555555">(704)-555-1234</a>
+          </p>
+          <strong><a href="mailto:example@maconcounty.com">Email Us</a></strong>
         </div>
       </div>
       <!-- Call to Action-->
@@ -203,22 +208,122 @@
           </h3>
         </div>
       </div>
-      <!-- Content Row: Rules and Regs -->
+      <!-- Content Row: Parks Schedules -->
       <div class="row gx-4 gx-lg-5">
+        <h2>Sports &amp; Activity Schedule</h2>
         <div class="mb-5">
           <div class="card h-100">
             <div class="card-body">
-              <h2 class="card-title">Rules &amp; Regulations</h2>
-              <p class="card-text">
-                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem
-                magni quas ex numquam, maxime minus quam molestias corporis
-                quod, ea minima accusamus.
-              </p>
-            </div>
-            <div class="card-footer">
-              <a class="btn btn-primary btn-sm" href="#!">More Info</a>
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th scope="col">Event</th>
+                    <th scope="col">Days</th>
+                    <th scope="col">Time</th>
+                    <th scope="col">Location</th>
+                  </tr>
+                </thead>
+                <tbody class="table-group-divider">
+                  <tr>
+                    <th scope="row">Badminton</th>
+                    <td>Monday-Saturday</td>
+                    <td>12:00pm</td>
+                    <td>Park One</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Little League Baseball</th>
+                    <td>Tuesday</td>
+                    <td>4:00pm</td>
+                    <td>Park Two</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Pickleball</th>
+                    <td>Wednesday, Friday-Saturday</td>
+                    <td>2:00pm</td>
+                    <td>Park One</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Yoga in the Park</th>
+                    <td>Saturday-Sunday</td>
+                    <td>11:00am</td>
+                    <td>Park Three</td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
           </div>
+        </div>
+      </div>
+      <!-- Content Row: Rules and Regs -->
+      <div class="row gx-4 gx-lg-5">
+        <div class="mb-5">
+          <h2>Rules &amp; Regulations</h2>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+            ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+            aliquip ex ea commodo consequat. Duis aute irure dolor in
+            reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
+            culpa qui officia deserunt mollit anim id est laborum.
+          </p>
+          <br />
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+            ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+            aliquip ex ea commodo consequat. Duis aute irure dolor in
+            reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
+            culpa qui officia deserunt mollit anim id est laborum.
+          </p>
+          <ul>
+            <li>
+              At vero eos et accusamus et iusto odio dignissimos ducimus qui
+              blanditiis praesentium
+            </li>
+            <li>
+              At vero eos et accusamus et iusto odio dignissimos ducimus qui
+              blanditiis praesentium
+            </li>
+            <li>
+              At vero eos et accusamus et iusto odio dignissimos ducimus qui
+              blanditiis praesentium
+            </li>
+            <li>
+              At vero eos et accusamus et iusto odio dignissimos ducimus qui
+              blanditiis praesentium
+            </li>
+            <li>
+              At vero eos et accusamus et iusto odio dignissimos ducimus qui
+              blanditiis praesentium
+            </li>
+            <li>
+              At vero eos et accusamus et iusto odio dignissimos ducimus qui
+              blanditiis praesentium
+            </li>
+            <li>
+              At vero eos et accusamus et iusto odio dignissimos ducimus qui
+              blanditiis praesentium
+            </li>
+            <li>
+              At vero eos et accusamus et iusto odio dignissimos ducimus qui
+              blanditiis praesentium
+            </li>
+            <li>
+              At vero eos et accusamus et iusto odio dignissimos ducimus qui
+              blanditiis praesentium
+            </li>
+          </ul>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+            ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+            aliquip ex ea commodo consequat. Duis aute irure dolor in
+            reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+            pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
+            culpa qui officia deserunt mollit anim id est laborum.
+          </p>
         </div>
       </div>
       <!-- Spot Reservation Form -->
@@ -234,6 +339,16 @@
             <div class="card-body">
               <h2 class="card-title">Reserve a Spot</h2>
               <form id="reserve-spot">
+                <!-- Location Options -->
+                <select
+                  class="form-select mb-3"
+                  aria-label="Choose a location to reserve"
+                >
+                  <option selected>Choose a location</option>
+                  <option value="1">Park A Shelter 1</option>
+                  <option value="2">Park A Shelter 2</option>
+                  <option value="3">Park B Shelter 1</option>
+                </select>
                 <!-- Phone Input -->
                 <div class="mb-3">
                   <label for="phoneInput" class="form-label"
@@ -256,6 +371,10 @@
                     We'll never share your email with anyone else.
                   </p>
                 </div>
+                <h4 class="mb-3">
+                  We&apos;ll call or email you to confirm details like dates and
+                  party size.
+                </h4>
                 <button type="submit" class="btn btn-primary">Submit</button>
               </form>
             </div>

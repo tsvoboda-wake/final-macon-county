@@ -8317,6 +8317,18 @@ textarea.form-control-lg {
   visibility: hidden !important;
 }
 
+#get-alerts {
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero-image {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("./images/employment.jpg") !important;  
+  background-position:top;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
 @media (min-width: 576px) {
   .float-sm-start {
     float: left !important;
