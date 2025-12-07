@@ -129,7 +129,7 @@
       <div class="card text-white bg-secondary my-5 py-4 text-center">
         <div class="card-body">
           <!-- <img/>  -->
-          <p class="text-white m-0">Next Meeting: January 5, 2026 - 4:00pm</p>
+          <h2 class="text-white m-0">Next Meeting: January 5, 2026 - 5:00pm</h2>
         </div>
       </div>
       <!-- Content Row: Upcoming Meetings-->
@@ -206,14 +206,16 @@
               </div>
               <div class="tab-pane" id="mar">
                 <p><strong>Date: </strong>3/5/2026 5:00pm</p>
-                <p><strong>Agenda: </strong>Lorem ipsum</p>              </div>
+                <p><strong>Agenda: </strong>Lorem ipsum</p>
+              </div>
               <div class="tab-pane" id="apr">
                 <p><strong>Date: </strong>4/5/2026 5:00pm</p>
                 <p><strong>Agenda: </strong>Lorem ipsum</p>
               </div>
               <div class="tab-pane" id="may">
                 <p><strong>Date: </strong>5/5/2026 5:00pm</p>
-                <p><strong>Agenda: </strong>Lorem ipsum</p>              </div>
+                <p><strong>Agenda: </strong>Lorem ipsum</p>
+              </div>
               <div class="tab-pane" id="jun">
                 <p><strong>Date: </strong>6/5/2026 5:00pm</p>
                 <p><strong>Agenda: </strong>Lorem ipsum</p>
@@ -250,49 +252,283 @@
       <!-- Content Row: Previous Meetings -->
       <div class="row gx-4 gx-lg-5">
         <h1>Previous Meetings Minutes</h1>
-        <div class="col-md-4 mb-5">
-          <div class="card h-100">
-            <div class="card-body">
-              <h2 class="card-title">Card One</h2>
-              <p class="card-text">
-                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem
-                magni quas ex numquam, maxime minus quam molestias corporis
-                quod, ea minima accusamus.
-              </p>
-            </div>
-            <div class="card-footer">
-              <a class="btn btn-primary btn-sm" href="#!">More Info</a>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-4 mb-5">
-          <div class="card h-100">
-            <div class="card-body">
-              <h2 class="card-title">Card Two</h2>
-              <p class="card-text">
-                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quod
-                tenetur ex natus at dolorem enim! Nesciunt pariatur voluptatem
-                sunt quam eaque, vel, non in id dolore voluptates quos eligendi
-                labore.
-              </p>
-            </div>
-            <div class="card-footer">
-              <a class="btn btn-primary btn-sm" href="#!">More Info</a>
+        <div class="accordion mb-5" id="meetingsAccordion">
+          <!-- Comment out to hide months as year goes on. 
+           Allows to for easier edits without needing to restructure the code.-->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseDec"
+                aria-expanded="false"
+                aria-controls="collapseDec"
+              >
+                December
+              </button>
+            </h2>
+            <div
+              id="collapseDec"
+              class="accordion-collapse collapse"
+              data-bs-parent="#meetingsAccordion"
+            >
+              <div class="accordion-body">
+                <p>Minutes for December Meeting</p>
+              </div>
             </div>
           </div>
-        </div>
-        <div class="col-md-4 mb-5">
-          <div class="card h-100">
-            <div class="card-body">
-              <h2 class="card-title">Card Three</h2>
-              <p class="card-text">
-                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem
-                magni quas ex numquam, maxime minus quam molestias corporis
-                quod, ea minima accusamus.
-              </p>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseNov"
+                aria-expanded="false"
+                aria-controls="collapseNov"
+              >
+                November
+              </button>
+            </h2>
+            <div
+              id="collapseNov"
+              class="accordion-collapse collapse"
+              data-bs-parent="#meetingsAccordion"
+            >
+              <div class="accordion-body">
+                <p>Minutes for November Meeting</p>
+              </div>
             </div>
-            <div class="card-footer">
-              <a class="btn btn-primary btn-sm" href="#!">More Info</a>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseOct"
+                aria-expanded="false"
+                aria-controls="collapseOct"
+              >
+                October
+              </button>
+            </h2>
+            <div
+              id="collapseOct"
+              class="accordion-collapse collapse"
+              data-bs-parent="#meetingsAccordion"
+            >
+              <div class="accordion-body">
+                <p>>Minutes for October Meeting</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseSep"
+                aria-expanded="false"
+                aria-controls="collapseSep"
+              >
+                September
+              </button>
+            </h2>
+            <div
+              id="collapseSep"
+              class="accordion-collapse collapse"
+              data-bs-parent="#meetingsAccordion"
+            >
+              <div class="accordion-body">
+                <p>Minutes for September Meeting</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseAug"
+                aria-expanded="false"
+                aria-controls="collapseAug"
+              >
+                August
+              </button>
+            </h2>
+            <div
+              id="collapseAug"
+              class="accordion-collapse collapse"
+              data-bs-parent="#meetingsAccordion"
+            >
+              <div class="accordion-body">
+                <p>Minutes for August Meeting</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseJul"
+                aria-expanded="false"
+                aria-controls="collapseJul"
+              >
+                July
+              </button>
+            </h2>
+            <div
+              id="collapseJul"
+              class="accordion-collapse collapse"
+              data-bs-parent="#meetingsAccordion"
+            >
+              <div class="accordion-body">
+                <p>Minutes for July Meeting</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseJun"
+                aria-expanded="false"
+                aria-controls="collapseJun"
+              >
+                June
+              </button>
+            </h2>
+            <div
+              id="collapseJun"
+              class="accordion-collapse collapse"
+              data-bs-parent="#meetingsAccordion"
+            >
+              <div class="accordion-body">
+                <p>Minutes for June Meeting</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseMay"
+                aria-expanded="false"
+                aria-controls="collapseMay"
+              >
+                May
+              </button>
+            </h2>
+            <div
+              id="collapseMay"
+              class="accordion-collapse collapse"
+              data-bs-parent="#meetingsAccordion"
+            >
+              <div class="accordion-body">
+                <p>Minutes for May Meeting</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseApr"
+                aria-expanded="false"
+                aria-controls="collapseApr"
+              >
+                April
+              </button>
+            </h2>
+            <div
+              id="collapseApr"
+              class="accordion-collapse collapse"
+              data-bs-parent="#meetingsAccordion"
+            >
+              <div class="accordion-body">
+                <p>Minutes for April Meeting</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseMar"
+                aria-expanded="false"
+                aria-controls="collapseMar"
+              >
+                March
+              </button>
+            </h2>
+            <div
+              id="collapseMar"
+              class="accordion-collapse collapse"
+              data-bs-parent="#meetingsAccordion"
+            >
+              <div class="accordion-body">
+                <p>Minutes for March Meeting</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseFeb"
+                aria-expanded="false"
+                aria-controls="collapseFeb"
+              >
+                February
+              </button>
+            </h2>
+            <div
+              id="collapseFeb"
+              class="accordion-collapse collapse"
+              data-bs-parent="#meetingsAccordion"
+            >
+              <div class="accordion-body">
+                <p>Minutes for February Meeting</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseJan"
+                aria-expanded="false"
+                aria-controls="collapseJan"
+              >
+                January
+              </button>
+            </h2>
+            <div
+              id="collapseJan"
+              class="accordion-collapse collapse"
+              data-bs-parent="#meetingsAccordion"
+            >
+              <div class="accordion-body">
+                <p>Minutes for January Meeting</p>
+              </div>
             </div>
           </div>
         </div>
