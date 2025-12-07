@@ -34,7 +34,7 @@
     <!-- Responsive navbar-->
     <nav class="navbar navbar-expand-lg navbar-dark bg-nav-dark">
       <div class="container px-5">
-        <a class="navbar-brand" href="#!"
+        <a class="navbar-brand" href="#"
           ><img src="images/mock-macon-county-north-carolina.png"
         /></a>
         <button
@@ -51,7 +51,7 @@
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
           <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="#!">Home</a>
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="./pages/meetings.html"
@@ -102,6 +102,20 @@
                       >Public Safety
                     </a>
                   </li>
+                  <li><a class="dropdown-item" href="#">Public Health</a></li>
+                  <li><a class="dropdown-item" href="#">Transportation</a></li>
+                  <li><a class="dropdown-item" href="#">Senior Services</a></li>
+                  <li><a class="dropdown-item" href="#">Social Services</a></li>
+                  <li><a class="dropdown-item" href="#">Education</a></li>
+                  <li><a class="dropdown-item" href="#">Board of Elections</a></li>
+                  <li><a class="dropdown-item" href="#">Geographic Information Services (GIS)</a></li>
+                  <li><a class="dropdown-item" href="#">Human Resources</a></li>
+                  <li><a class="dropdown-item" href="#">Planning &amp; Zoning</a></li>
+                  <li><a class="dropdown-item" href="#">Register of Deeds</a></li>
+                  <li><a class="dropdown-item" href="#">Veteran Services</a></li>
+                  <li><a class="dropdown-item" href="#">Water Quality</a></li>
+                  <li><a class="dropdown-item" href="#">Waste Services</a></li>
+                  <li><a class="dropdown-item" href="#">Human Resources</a></li>
                 </ul>
               </div>
             </li>
@@ -204,26 +218,85 @@
           <strong><a href="mailto:example@maconcounty.com">Email Us</a></strong>
         </div>
       </div>
-      <!-- Call to Action-->
-      <h2>Discover Departments</h2>
+      <!-- Content Row(s): Popeular Resources -->
       <div class="row gx-4 gx-lg-5">
-        <div class="card text-white bg-secondary my-5 py-4 text-center">
-          <div class="card-body">
-            <p class="text-white m-0">
-              This call to action card is a great place to showcase some
-              important information or display a clever tagline!
-            </p>
+        <h2>Popular Resources</h2>
+        <div class="col-md-4 mb-5">
+          <div class="card h-100">
+            <div class="card-body bg-primary text-white">
+              <h3 class="card-title">Parks &amp; Recreation</h3>
+            </div>
+            <div class="card-footer">
+              <a class="btn btn-primary btn-sm" href="#">More Info</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-5">
+          <div class="card h-100">
+            <div class="card-body bg-primary text-white">
+              <h3 class="card-title">Public Health</h3>
+            </div>
+            <div class="card-footer">
+              <a class="btn btn-primary btn-sm" href="#">More Info</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-5">
+          <div class="card h-100">
+            <div class="card-body bg-primary text-white">
+              <h3 class="card-title">Public Safety</h3>
+            </div>
+            <div class="card-footer">
+              <a class="btn btn-primary btn-sm" href="#">More Info</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row gx-4 gx-lg-5">
+        <div class="col-md-4 mb-5">
+          <div class="card h-100">
+            <div class="card-body bg-primary text-white">
+              <h3 class="card-title">Tax Department</h3>
+            </div>
+            <div class="card-footer">
+              <a class="btn btn-primary btn-sm" href="#">More Info</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-5">
+          <div class="card h-100">
+            <div class="card-body bg-primary text-white">
+              <h3 class="card-title">Board of Elections</h3>
+            </div>
+            <div class="card-footer">
+              <a class="btn btn-primary btn-sm" href="#">More Info</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-5">
+          <div class="card h-100">
+            <div class="card-body bg-primary text-white">
+              <h3 class="card-title">Planning, Permitting, &amp; Development</h3>
+            </div>
+            <div class="card-footer">
+              <a class="btn btn-primary btn-sm" href="#">More Info</a>
+            </div>
           </div>
         </div>
       </div>
 
-      <!-- Content Row-->
-      <h2>Stay Informed</h2>
+      <!-- Content Row: Local News -->
       <div class="row gx-4 gx-lg-5">
+        <h2>Stay Informed</h2>
         <div class="col-md-4 mb-5">
           <div class="card h-100">
+            <img
+            src="./images/library.jpg"
+            alt="Library interior with shelves of books and wall of windows"
+            class="card-img-top"
+          />
             <div class="card-body">
-              <h2 class="card-title">Card One</h2>
+              <h2 class="card-title">New Library Opens</h2>
               <p class="card-text">
                 Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem
                 magni quas ex numquam, maxime minus quam molestias corporis
@@ -231,14 +304,19 @@
               </p>
             </div>
             <div class="card-footer">
-              <a class="btn btn-primary btn-sm" href="#!">More Info</a>
+              <a class="btn btn-primary btn-sm" href="#">More Info</a>
             </div>
           </div>
         </div>
         <div class="col-md-4 mb-5">
           <div class="card h-100">
+            <img
+                src="./images/pet-adoption.jpg"
+                alt="Black terrier puppy getting pet by potential owner at adoption event"
+                class="card-img-top"
+              />
             <div class="card-body">
-              <h2 class="card-title">Card Two</h2>
+              <h2 class="card-title">Pet Adoption Event</h2>
               <p class="card-text">
                 Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quod
                 tenetur ex natus at dolorem enim! Nesciunt pariatur voluptatem
@@ -247,14 +325,15 @@
               </p>
             </div>
             <div class="card-footer">
-              <a class="btn btn-primary btn-sm" href="#!">More Info</a>
+              <a class="btn btn-primary btn-sm" href="#">More Info</a>
             </div>
           </div>
         </div>
         <div class="col-md-4 mb-5">
           <div class="card h-100">
+            <img src="./images/food-drive.jpg" alt="" class="card-img-top" />
             <div class="card-body">
-              <h2 class="card-title">Card Three</h2>
+              <h2 class="card-title">Local Food Drive</h2>
               <p class="card-text">
                 Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem
                 magni quas ex numquam, maxime minus quam molestias corporis
@@ -262,7 +341,7 @@
               </p>
             </div>
             <div class="card-footer">
-              <a class="btn btn-primary btn-sm" href="#!">More Info</a>
+              <a class="btn btn-primary btn-sm" href="#">More Info</a>
             </div>
           </div>
         </div>
@@ -341,6 +420,9 @@
       construction: Joe Holland https://unsplash.com/photos/man-in-white-hard-hat-standing-on-brown-wooden-dock-during-daytime-80zZ1s24Nag
       clerk: Centre for Ageing Better https://unsplash.com/photos/a-person-sitting-at-a-desk-I-1cKK1-bnY
       manager: Microsoft 365 https://unsplash.com/photos/a-person-sitting-in-a-room-nhBYukjZg_I
+      food-drive: Jacob McGowin https://unsplash.com/photos/a-pile-of-cans-of-food-sitting-next-to-each-other-514ttExZr1U
+      library: Wu Yi https://unsplash.com/photos/white-wooden-table-with-orange-chairs-uTCnR-J9n44
+      pet-adoption: Helena Lopes https://unsplash.com/photos/black-and-white-coated-dog-6f974kVCADM
     -->
   </body>
 </html>
