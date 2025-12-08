@@ -6561,6 +6561,10 @@ textarea.form-control-lg {
   font-weight: bold;
 }
 
+#messageHelp, #emailHelp {
+  color:#3d3d3d;
+}
+
 .hero-image {
   background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
     url("./images/employment.jpg") !important;
